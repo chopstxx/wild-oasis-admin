@@ -1,6 +1,6 @@
 import { createGlobalStyle } from "styled-components";
 
-const GlobalStyles = createGlobalStyle`
+export const GlobalStyles = createGlobalStyle`
 :root {
   /* Indigo */
   --color-brand-50: #eef2ff;
@@ -180,5 +180,3 @@ img {
 --image-grayscale: 10%;
 --image-opacity: 90%; */
 `;
-
-export default GlobalStyles;

@@ -1,8 +1,8 @@
 import styled from "styled-components";
 
 import { useMoveBack } from "../hooks/useMoveBack";
-import Heading from "../ui/Heading";
-import Button from "@/ui/Button";
+import { Button } from "@/ui/Button/Button";
+import { Heading } from "@/ui/Heading/Heading";
 
 const StyledPageNotFound = styled.main`
   height: 100vh;
@@ -28,7 +28,7 @@ const Box = styled.div`
   }
 `;
 
-function PageNotFound() {
+export function PageNotFound() {
   const moveBack = useMoveBack();
 
   return (
@@ -42,5 +42,3 @@ function PageNotFound() {
     </StyledPageNotFound>
   );
 }
-
-export default PageNotFound;
